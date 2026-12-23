@@ -1,3 +1,4 @@
+# Made obsolete: pmw3-trainer has native FPS unlocking by version 1.1. 
 # Pac-Man has never seen this many frames!
 
 Removes the 60 FPS cap from the PC version of Pac-Man World 3. The target FPS
